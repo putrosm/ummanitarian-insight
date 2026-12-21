@@ -54,4 +54,5 @@
 | 046 | 046-tembagapura-twelve-hours-health-workers | Twelve Hours, Twelve Rivers: Why Are 136 Clinics Still Short of Staff? | Nov 2026 | Internal (article-card, hero) | Hermes (Staf Mesin) |
 | 047 | 047-palestine-declaration-rainy-season-gaza | Forty Thousand Shelters, Thirty-Eight Years: What Does the Declaration Mean in a Flooded Tent? | Nov 2026 | Internal (article-card, hero) | Hermes (Staf Mesin) |
 | 048 | 048-security-council-two-speeds | Four Days to Sanctions, Forty-Seven Years Without: Two Speeds at the Security Council | Nov 2026 | Internal (article-card) | Hermes (Staf Mesin) |
-| 049 | 049-sixteen-negotiation-terms-front-line | Sixteen Terms in Eighteen Seconds: Three Tactics That Vanish at a Checkpoint | Nov 2026 | Internal (article-card, hero) | Hermes (Staf Mesin) |
+| 049 | 049-sixteen-negotiation-terms-front-line | Sixteen Terms in Eighteen Seconds: Three Tactics That Vanish at a Checkpoint | Nov 2026 | Internal (article-card) | Hermes (Staf Mesin) |
+| 050 | 050-wamena-health-services-recover-last | Sixty-Two Dead, Eleven Thousand Displaced: Why Health Services Recover Last | Dec 2026 | Internal (article-card, hero) | Hermes (Staf Mesin) |
